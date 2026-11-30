@@ -61,7 +61,7 @@ I'm a developer who enjoys building web applications from the first pixel of the
 ## 💜 Let's Connect
 
 <p align="center">
-  <a href="mailto:adisetionugroho28@gmail.com"><img src="https://img.shields.io/badge/Email-4F5BD5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="mailto:adisetionugroho28@gmail.com"><img src="https://img.shields.io/badge/Email-2FB3C8?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/adi-setio-nugroho-a0902b393/?isSelfProfile=true"><img src="https://img.shields.io/badge/LinkedIn-F06EA9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://instagram.com/adiss_works/"><img src="https://img.shields.io/badge/Instagram-4F5BD5?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
