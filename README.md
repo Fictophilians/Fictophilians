@@ -44,7 +44,7 @@ I build web and mobile applications end to end — from the interface down to th
 </details>
 
 <details>
-  <summary><b>Frontend &amp; Mobile</b></summary>
+  <summary><b>Frontend &amp; Mobile Frameworks</b></summary>
   <br/>
 
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
@@ -54,7 +54,7 @@ I build web and mobile applications end to end — from the interface down to th
 </details>
 
 <details>
-  <summary><b>Backend</b></summary>
+  <summary><b>Backend Frameworks</b></summary>
   <br/>
 
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -81,7 +81,7 @@ I build web and mobile applications end to end — from the interface down to th
 </details>
 
 <details>
-  <summary><b>Tools</b></summary>
+  <summary><b>Development Tools</b></summary>
   <br/>
 
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
