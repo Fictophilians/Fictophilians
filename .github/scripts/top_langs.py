@@ -22,9 +22,9 @@ MAX_LANGS = int(os.environ.get("MAX_LANGS", "6"))
 EXCLUDE = {s.strip().lower() for s in os.environ.get("EXCLUDE_LANGS", "").split(",") if s.strip()}
 OUTPUT = os.environ.get("OUTPUT", "top-langs.svg")
 
-# Theme: indigo, rose pink, aqua (from the profile picture)
-COLORS = ["#4F5BD5", "#F06EA9", "#7FDDEA"]
-BG, TITLE, TEXT, TRACK = "#0D1117", "#F06EA9", "#C9D1D9", "#21262D"
+# Theme: slate + blue
+COLORS = ["#3B82F6", "#60A5FA", "#93C5FD"]
+BG, TITLE, TEXT, TRACK = "#0D1117", "#3B82F6", "#C9D1D9", "#21262D"
 
 
 def get(url):
@@ -65,11 +65,12 @@ def render(totals):
         "text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}",
         f".t{{font-size:18px;font-weight:600;fill:{TITLE}}}",
         f".n{{font-size:13px;fill:{TEXT}}}",
-        ".p{font-size:12px;fill:#9BA4B5}",
+        ".p{font-size:12px;fill:#8B949E}",
         ".b{transform-box:fill-box;transform-origin:left center;animation:g .9s ease-out both}",
         "@keyframes g{from{transform:scaleX(0)}to{transform:scaleX(1)}}",
         "</style>",
         f'<rect width="{width}" height="{height}" rx="6" fill="{BG}"/>',
+        f'<rect x="0.5" y="0.5" width="{width - 1}" height="{height - 1}" rx="6" fill="none" stroke="#30363D"/>',
         '<text class="t" x="25" y="35">Most Used Languages</text>',
     ]
     for i, (lang, size) in enumerate(items):

@@ -1,12 +1,9 @@
 <!-- ===== BANNER ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:3B82F6&height=120&section=header&text=Adi%20Setio&fontSize=44&fontColor=FFFFFF&fontAlignY=58&desc=Fullstack%20%7C%20Backend%20%7C%20Mobile&descSize=16&descAlignY=80" width="100%" alt="Adi Setio" />
+  <img src="./banner-wide.gif" alt="banner" width="100%" />
 </p>
 
-<!-- ===== TYPING ===== -->
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=3B82F6&center=true&vCenter=true&width=600&height=50&lines=Fullstack+Developer;Backend+Developer;Software+Engineer" alt="Fullstack Developer, Backend Developer, Software Engineer" />
-</p>
+<h1 align="center">Adi Setio</h1>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
 
@@ -50,7 +47,7 @@ I build web and mobile applications end to end — from the interface down to th
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+  <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" />
 </details>
 
 <details>
@@ -104,7 +101,7 @@ I build web and mobile applications end to end — from the interface down to th
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fictophilians&hide_border=true&area=true&bg_color=0D1117&color=3B82F6&line=3B82F6&point=8B949E&title_color=3B82F6" width="100%" alt="Contribution graph" />
+  <img src="https://ghchart.rshah.org/3B82F6/Fictophilians" alt="Contribution graph" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
@@ -112,14 +109,9 @@ I build web and mobile applications end to end — from the interface down to th
 ## Let's Connect
 
 <p align="center">
-  <a href="mailto:adisetionugroho28@gmail.com"><img src="https://img.shields.io/badge/Email-3B82F6?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/adi-setio-nugroho-a0902b393/"><img src="https://img.shields.io/badge/LinkedIn-3B82F6?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/adiss_works/"><img src="https://img.shields.io/badge/Instagram-3B82F6?style=flat-square&logo=instagram&logoColor=white" /></a>
-  <a href="https://github.com/Fictophilians"><img src="https://img.shields.io/badge/GitHub-3B82F6?style=flat-square&logo=github&logoColor=white" /></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Fictophilians&label=Profile%20views&color=3B82F6&style=flat-square" alt="Profile views" />
+  <a href="mailto:adisetionugroho28@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/adi-setio-nugroho-a0902b393/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/adiss_works/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 <!-- ===== FOOTER ===== -->
