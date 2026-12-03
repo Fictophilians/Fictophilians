@@ -5,6 +5,10 @@
 
 <h1 align="center">Adi Setio</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=3B82F6&center=true&vCenter=true&width=600&height=50&lines=Fullstack+Developer;Backend+Developer;Software+Engineer" alt="Fullstack Developer, Backend Developer, Software Engineer" />
+</p>
+
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
 
 ## About Me
@@ -98,10 +102,6 @@ I build web and mobile applications end to end — from the interface down to th
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=Fictophilians&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakNum=FFFFFF&currStreakLabel=3B82F6&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/3B82F6/Fictophilians" alt="Contribution graph" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
