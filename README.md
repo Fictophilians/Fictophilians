@@ -1,6 +1,6 @@
 <!-- ===== BANNER ===== -->
 <p align="center">
-  <img src="./banner-wide.gif" alt="banner" width="100%" />
+  <img src="./Deltarune.gif" alt="banner" width="100%" />
 </p>
 
 <h1 align="center">Adi Setio</h1>
