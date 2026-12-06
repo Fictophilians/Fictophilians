@@ -105,7 +105,7 @@ I love building web and mobile applications end to end — from the interface do
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=Fictophilians&hide_border=true&background=0D1117&ring=3B82F6&fire=3B82F6&currStreakNum=FFFFFF&currStreakLabel=3B82F6&sideNums=FFFFFF&sideLabels=8B949E&dates=8B949E" alt="GitHub streak" />
+  <img src="./contributions.svg" alt="GitHub contributions, current streak, longest streak" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
