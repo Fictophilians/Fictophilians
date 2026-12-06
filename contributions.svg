@@ -1,24 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="495" height="200" viewBox="0 0 495 200" role="img" aria-label="GitHub contributions: 357 total, 15 day streak">
-<style>
-text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
-.v{font-size:30px;font-weight:700;fill:#FFFFFF}
-.l{font-size:10.5px;font-weight:600;fill:#3B82F6;letter-spacing:1.1px}
-.d{font-size:11.5px;fill:#8B949E}
-.f{font-size:10px;fill:#8B949E}
-</style>
-<rect width="495" height="200" rx="6" fill="#0D1117"/>
-<rect x="0.5" y="0.5" width="494" height="199" rx="6" fill="none" stroke="#30363D"/>
-<text class="v" x="82.5" y="82" text-anchor="middle">357</text>
-<text class="l" x="82.5" y="107" text-anchor="middle">TOTAL CONTRIBUTIONS</text>
-<text class="d" x="82.5" y="128" text-anchor="middle">Last 365 days</text>
-<text class="v" x="247.5" y="82" text-anchor="middle">15</text>
-<text class="l" x="247.5" y="107" text-anchor="middle">CURRENT STREAK</text>
-<text class="d" x="247.5" y="128" text-anchor="middle">Nov 22, 2026</text>
-<line x1="165.0" y1="34" x2="165.0" y2="146" stroke="#30363D" stroke-width="1"/>
-<text class="v" x="412.5" y="82" text-anchor="middle">15</text>
-<text class="l" x="412.5" y="107" text-anchor="middle">LONGEST STREAK</text>
-<text class="d" x="412.5" y="128" text-anchor="middle">Nov 22 - Dec 6, 2026</text>
-<line x1="330.0" y1="34" x2="330.0" y2="146" stroke="#30363D" stroke-width="1"/>
-<line x1="24" y1="160" x2="471" y2="160" stroke="#30363D" stroke-width="1"/>
-<text class="f" x="247.5" y="179" text-anchor="middle">@ Fictophilians · updated Dec 06, 2026 04:31 UTC</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 200" width="495px" height="200px" role="img" direction="ltr" aria-label="GitHub contributions: 357 total, 15 day streak">
+<defs>
+<clipPath id="outer_rectangle"><rect width="495" height="200" rx="4.5"/></clipPath>
+<mask id="mask_out_ring_behind_fire">
+<rect width="495" height="200" fill="white"/>
+<ellipse cx="247.5" cy="32" rx="13" ry="18" fill="black"/>
+</mask>
+</defs>
+<g clip-path="url(#outer_rectangle)">
+<rect fill="#0D1117" rx="4.5" x="0.5" y="0.5" width="494" height="199"/>
+<line x1="165" y1="28" x2="165" y2="170" stroke="#30363D" stroke-width="1"/>
+<line x1="330" y1="28" x2="330" y2="170" stroke="#30363D" stroke-width="1"/>
+<g transform="translate(82.5, 48)"><text x="0" y="32" text-anchor="middle" fill="#ffffff" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="700" font-size="28px">357</text></g>
+<g transform="translate(82.5, 84)"><text x="0" y="18" text-anchor="middle" fill="#8B949E" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="400" font-size="14px">Total Contributions</text></g>
+<g transform="translate(82.5, 114)"><text x="0" y="16" text-anchor="middle" fill="#8B949E" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="400" font-size="12px">Dec 7, 2025 - Present</text></g>
+<g transform="translate(247.5, 108)"><text x="0" y="18" text-anchor="middle" fill="#3B82F6" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="700" font-size="14px">Current Streak</text></g>
+<g transform="translate(247.5, 145)"><text x="0" y="16" text-anchor="middle" fill="#8B949E" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="400" font-size="12px">Nov 22 - Dec 6</text></g>
+<g mask="url(#mask_out_ring_behind_fire)">
+<circle cx="247.5" cy="71" r="40" fill="none" stroke="#3B82F6" stroke-width="5"/>
+</g>
+<g transform="translate(247.5, 19.5)" fill="#3B82F6">
+<path d="M 1.5 0.67 C 1.5 0.67 2.24 3.32 2.24 5.47 C 2.24 7.53 0.89 9.2 -1.17 9.2 C -3.23 9.2 -4.79 7.53 -4.79 5.47 L -4.76 5.11 C -6.78 7.51 -8 10.62 -8 13.99 C -8 18.41 -4.42 22 0 22 C 4.42 22 8 18.41 8 13.99 C 8 8.6 5.41 3.79 1.5 0.67 Z M -0.29 19 C -2.07 19 -3.51 17.6 -3.51 15.86 C -3.51 14.24 -2.46 13.1 -0.7 12.74 C 1.07 12.38 2.9 11.53 3.92 10.16 C 4.31 11.45 4.51 12.81 4.51 14.2 C 4.51 16.85 2.36 19 -0.29 19 Z"/>
+</g>
+<g transform="translate(247.5, 48)"><text x="0" y="32" text-anchor="middle" fill="#ffffff" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="700" font-size="28px">15</text></g>
+<g transform="translate(412.5, 48)"><text x="0" y="32" text-anchor="middle" fill="#ffffff" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="700" font-size="28px">15</text></g>
+<g transform="translate(412.5, 84)"><text x="0" y="18" text-anchor="middle" fill="#8B949E" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="400" font-size="14px">Longest Streak</text></g>
+<g transform="translate(412.5, 114)"><text x="0" y="16" text-anchor="middle" fill="#8B949E" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="400" font-size="12px">Nov 22 - Dec 6</text></g>
+</g>
 </svg>
