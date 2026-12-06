@@ -8,6 +8,7 @@
 </defs>
 <g clip-path="url(#outer_rectangle)">
 <rect fill="#0D1117" rx="4.5" x="0.5" y="0.5" width="494" height="199"/>
+<rect fill="none" stroke="#30363D" stroke-width="1" rx="4.5" x="0.5" y="0.5" width="494" height="199"/>
 <line x1="165" y1="28" x2="165" y2="170" stroke="#30363D" stroke-width="1"/>
 <line x1="330" y1="28" x2="330" y2="170" stroke="#30363D" stroke-width="1"/>
 <g transform="translate(82.5, 48)"><text x="0" y="32" text-anchor="middle" fill="#ffffff" stroke="none" font-family='"Segoe UI", Ubuntu, sans-serif' font-weight="700" font-size="28px">359</text></g>

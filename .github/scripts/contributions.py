@@ -150,6 +150,8 @@ def render(total, days, cur_len, cur_start, best_len, best_start, best_end):
             "</defs>",
             '<g clip-path="url(#outer_rectangle)">',
             f'<rect fill="{BG}" rx="4.5" x="0.5" y="0.5" width="{W - 1}" height="{H - 1}"/>',
+            f'<rect fill="none" stroke="{BORDER}" stroke-width="1" rx="4.5" '
+            f'x="0.5" y="0.5" width="{W - 1}" height="{H - 1}"/>',
             f'<line x1="165" y1="28" x2="165" y2="170" stroke="{BORDER}" stroke-width="1"/>',
             f'<line x1="330" y1="28" x2="330" y2="170" stroke="{BORDER}" stroke-width="1"/>',
             # total contributions
