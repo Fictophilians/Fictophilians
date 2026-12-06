@@ -105,7 +105,7 @@ I love building web and mobile applications end to end — from the interface do
 </p>
 
 <p align="center">
-  <img src="./contributions.svg" alt="GitHub contributions, current streak, longest streak" />
+  <img src="./contributions.svg?v=2" alt="GitHub contributions, current streak, longest streak" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
