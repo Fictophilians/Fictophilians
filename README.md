@@ -3,8 +3,6 @@
   <img src="./Deltarune_banner-wide.gif" alt="banner" width="100%" />
 </p>
 
-<h1 align="center">Adi Setio</h1>
-
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=900&color=3B82F6&center=true&vCenter=true&width=600&height=50&lines=Fullstack+Developer;Backend+Developer;Software+Engineer" alt="Fullstack Developer, Backend Developer, Software Engineer" />
 </p>
