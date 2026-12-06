@@ -93,62 +93,89 @@ def streaks(days):
     return 0, None, longest[0], longest[1], longest[2]
 
 
-def fmt_range(start, end):
+def fmt_range(start, end=None, with_year=True):
     if not start:
         return ""
     a = _as_date(start)
     if end and end != start:
         b = _as_date(end)
         if a.year == b.year:
-            return f"{a.strftime('%b')} {a.day} - {b.strftime('%b')} {b.day}, {b.year}"
+            return f"{a.strftime('%b')} {a.day} - {b.strftime('%b')} {b.day}"
         return f"{a.strftime('%b')} {a.day}, {a.year} - {b.strftime('%b')} {b.day}, {b.year}"
-    return f"{a.strftime('%b')} {a.day}, {a.year}"
+    if with_year:
+        return f"{a.strftime('%b')} {a.day}, {a.year}"
+    return f"{a.strftime('%b')} {a.day}"
+
+
+FONT = '"Segoe UI", Ubuntu, sans-serif'
+FIRE = (
+    "M 1.5 0.67 C 1.5 0.67 2.24 3.32 2.24 5.47 C 2.24 7.53 0.89 9.2 -1.17 9.2 "
+    "C -3.23 9.2 -4.79 7.53 -4.79 5.47 L -4.76 5.11 C -6.78 7.51 -8 10.62 -8 13.99 "
+    "C -8 18.41 -4.42 22 0 22 C 4.42 22 8 18.41 8 13.99 C 8 8.6 5.41 3.79 1.5 0.67 Z "
+    "M -0.29 19 C -2.07 19 -3.51 17.6 -3.51 15.86 C -3.51 14.24 -2.46 13.1 -0.7 12.74 "
+    "C 1.07 12.38 2.9 11.53 3.92 10.16 C 4.31 11.45 4.51 12.81 4.51 14.2 "
+    "C 4.51 16.85 2.36 19 -0.29 19 Z"
+)
+
+
+def _text(cx, ty, value, size, weight, fill):
+    return (
+        f'<g transform="translate({cx}, {ty})">'
+        f'<text x="0" y="{size + 4}" text-anchor="middle" fill="{fill}" stroke="none" '
+        f'font-family=\'{FONT}\' font-weight="{weight}" font-size="{size}px">'
+        f"{escape(str(value))}</text></g>"
+    )
 
 
 def render(total, days, cur_len, cur_start, best_len, best_start, best_end):
-    col = W / 3
-    centers = [col * 0.5, col * 1.5, col * 2.5]
-    updated = datetime.now(timezone.utc).strftime("%b %d, %Y %H:%M UTC")
+    """Layout mirrors streak-stats.demolab.com so the card looks like the old one."""
+    ordered = sorted(days)
+    last = ordered[-1] if ordered else None
+    total_range = f"{fmt_range(ordered[0])} - Present" if ordered else ""
+    cur_range = fmt_range(cur_start, last) if cur_len else ""
+    best_range = fmt_range(best_start, best_end) if best_len else ""
+    shown_total = f"{total:,}" if total is not None else "-"
 
-    cells = [
-        (f"{total:,}" if total is not None else "-", "TOTAL CONTRIBUTIONS", "Last 365 days"),
-        (f"{cur_len}", "CURRENT STREAK", fmt_range(cur_start, None) if cur_len else "No active streak"),
-        (f"{best_len}", "LONGEST STREAK", fmt_range(best_start, best_end) if best_len else "-"),
-    ]
-
-    out = [
-        f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" '
-        f'role="img" aria-label="GitHub contributions: {total} total, {cur_len} day streak">',
-        "<style>",
-        "text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}",
-        f".v{{font-size:30px;font-weight:700;fill:#FFFFFF}}",
-        f".l{{font-size:10.5px;font-weight:600;fill:{TITLE};letter-spacing:1.1px}}",
-        f".d{{font-size:11.5px;fill:{MUTED}}}",
-        f".f{{font-size:10px;fill:{MUTED}}}",
-        "</style>",
-        f'<rect width="{W}" height="{H}" rx="6" fill="{BG}"/>',
-        f'<rect x="0.5" y="0.5" width="{W - 1}" height="{H - 1}" rx="6" fill="none" stroke="{BORDER}"/>',
-    ]
-
-    for i, (value, label, desc) in enumerate(cells):
-        cx = centers[i]
-        out += [
-            f'<text class="v" x="{cx}" y="82" text-anchor="middle">{escape(value)}</text>',
-            f'<text class="l" x="{cx}" y="107" text-anchor="middle">{escape(label)}</text>',
-            f'<text class="d" x="{cx}" y="128" text-anchor="middle">{escape(desc)}</text>',
+    return "\n".join(
+        [
+            f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
+            f'width="{W}px" height="{H}px" role="img" direction="ltr" '
+            f'aria-label="GitHub contributions: {shown_total} total, {cur_len} day streak">',
+            "<defs>",
+            f'<clipPath id="outer_rectangle"><rect width="{W}" height="{H}" rx="4.5"/></clipPath>',
+            '<mask id="mask_out_ring_behind_fire">',
+            f'<rect width="{W}" height="{H}" fill="white"/>',
+            '<ellipse cx="247.5" cy="32" rx="13" ry="18" fill="black"/>',
+            "</mask>",
+            "</defs>",
+            '<g clip-path="url(#outer_rectangle)">',
+            f'<rect fill="{BG}" rx="4.5" x="0.5" y="0.5" width="{W - 1}" height="{H - 1}"/>',
+            f'<line x1="165" y1="28" x2="165" y2="170" stroke="{BORDER}" stroke-width="1"/>',
+            f'<line x1="330" y1="28" x2="330" y2="170" stroke="{BORDER}" stroke-width="1"/>',
+            # total contributions
+            _text(82.5, 48, shown_total, 28, 700, "#ffffff"),
+            _text(82.5, 84, "Total Contributions", 14, 400, MUTED),
+            _text(82.5, 114, total_range, 12, 400, MUTED),
+            # current streak
+            _text(247.5, 108, "Current Streak", 14, 700, ACCENT),
+            _text(247.5, 145, cur_range, 12, 400, MUTED),
+            '<g mask="url(#mask_out_ring_behind_fire)">',
+            f'<circle cx="247.5" cy="71" r="40" fill="none" stroke="{ACCENT}" stroke-width="5"/>',
+            "</g>",
+            f'<g transform="translate(247.5, 19.5)" fill="{ACCENT}">',
+            f'<path d="{FIRE}"/>',
+            "</g>",
+            f'<g transform="translate(247.5, 48)"><text x="0" y="32" text-anchor="middle" '
+            f'fill="#ffffff" stroke="none" font-family=\'{FONT}\' font-weight="700" '
+            f'font-size="28px">{cur_len}</text></g>',
+            # longest streak
+            _text(412.5, 48, best_len, 28, 700, "#ffffff"),
+            _text(412.5, 84, "Longest Streak", 14, 400, MUTED),
+            _text(412.5, 114, best_range, 12, 400, MUTED),
+            "</g>",
+            "</svg>",
         ]
-        if i:
-            x = col * i
-            out.append(
-                f'<line x1="{x}" y1="34" x2="{x}" y2="146" stroke="{BORDER}" stroke-width="1"/>'
-            )
-
-    out += [
-        f'<line x1="24" y1="160" x2="{W - 24}" y2="160" stroke="{BORDER}" stroke-width="1"/>',
-        f'<text class="f" x="{W / 2}" y="179" text-anchor="middle">@ {USER} · updated {updated}</text>',
-        "</svg>",
-    ]
-    return "\n".join(out) + "\n"
+    ) + "\n"
 
 
 def main():
