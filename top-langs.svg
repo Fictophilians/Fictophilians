@@ -12,26 +12,26 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <text class="t" x="25" y="35">Most Used Languages</text>
 <text class="n" x="25" y="73">Dart</text>
 <rect x="150" y="62" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="62" width="131.3" height="12" rx="6" fill="#3B82F6" style="animation-delay:0.0s"/>
-<text class="p" x="432" y="73">48.6%</text>
-<text class="n" x="25" y="103">HTML</text>
+<rect class="b" x="150" y="62" width="124.7" height="12" rx="6" fill="#3B82F6" style="animation-delay:0.0s"/>
+<text class="p" x="432" y="73">46.2%</text>
+<text class="n" x="25" y="103">TypeScript</text>
 <rect x="150" y="92" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="92" width="32.1" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.1s"/>
-<text class="p" x="432" y="103">11.9%</text>
-<text class="n" x="25" y="133">JavaScript</text>
+<rect class="b" x="150" y="92" width="35.5" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.1s"/>
+<text class="p" x="432" y="103">13.1%</text>
+<text class="n" x="25" y="133">HTML</text>
 <rect x="150" y="122" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="122" width="24.4" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.2s"/>
-<text class="p" x="432" y="133">9.0%</text>
-<text class="n" x="25" y="163">TypeScript</text>
+<rect class="b" x="150" y="122" width="30.5" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.2s"/>
+<text class="p" x="432" y="133">11.3%</text>
+<text class="n" x="25" y="163">JavaScript</text>
 <rect x="150" y="152" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="152" width="23.0" height="12" rx="6" fill="#3B82F6" style="animation-delay:0.3s"/>
-<text class="p" x="432" y="163">8.5%</text>
+<rect class="b" x="150" y="152" width="23.2" height="12" rx="6" fill="#3B82F6" style="animation-delay:0.3s"/>
+<text class="p" x="432" y="163">8.6%</text>
 <text class="n" x="25" y="193">C++</text>
 <rect x="150" y="182" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="182" width="22.0" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.4s"/>
-<text class="p" x="432" y="193">8.2%</text>
+<rect class="b" x="150" y="182" width="20.9" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.4s"/>
+<text class="p" x="432" y="193">7.7%</text>
 <text class="n" x="25" y="223">CMake</text>
 <rect x="150" y="212" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="212" width="17.0" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.5s"/>
-<text class="p" x="432" y="223">6.3%</text>
+<rect class="b" x="150" y="212" width="16.1" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.5s"/>
+<text class="p" x="432" y="223">6.0%</text>
 </svg>
