@@ -11,7 +11,7 @@
 
 ## About Me
 
-I'm Adi Setio Nugroho, A Vocational student who love building web and mobile applications end to end — from the interface down to the API and the database behind it. I care about clean structure, predictable behavior, and interfaces that stay simple to use yet look fabulous. Most of my work is in Dart/Flutter, Node.js, and MySQL, and I'm always picking up new tools along the way.
+I'm a Vocational student who love building web and mobile applications end to end — from the interface down to the API and the database behind it. I care about clean structure, predictable behavior, and interfaces that stay simple to use yet look fabulous. Most of my work is in Dart/Flutter, Node.js, and MySQL, and I'm always picking up new tools along the way.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
 
