@@ -17,6 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: main
+
+      - uses: actions/checkout@v4
+        with:
+          ref: cards
+          path: cards
 
       - uses: actions/setup-python@v5
         with:
@@ -25,12 +32,16 @@ jobs:
       - name: Generate card
         env:
           GH_USER: Fictophilians
-        run: python .github/scripts/contributions.py
+          OUTPUT: cards/contributions.svg
+        run: python main/.github/scripts/contributions.py
 
       - name: Commit if changed
+        working-directory: cards
         run: |
           git config user.name "Fictophilians"
           git config user.email "adisetionugroho28@gmail.com"
           git add contributions.svg
-          git diff --staged --quiet || git commit -m "chore: update contributions card"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update contributions card"
+            git push origin HEAD:cards
+          fi

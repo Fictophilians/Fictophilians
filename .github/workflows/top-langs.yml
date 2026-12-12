@@ -17,6 +17,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          path: main
+
+      - uses: actions/checkout@v4
+        with:
+          ref: cards
+          path: cards
 
       - uses: actions/setup-python@v5
         with:
@@ -27,13 +34,17 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: Fictophilians
           MAX_LANGS: "6"
+          OUTPUT: cards/top-langs.svg
           # EXCLUDE_LANGS: "Shell,Jupyter Notebook"
-        run: python .github/scripts/top_langs.py
+        run: python main/.github/scripts/top_langs.py
 
       - name: Commit if changed
+        working-directory: cards
         run: |
           git config user.name "Fictophilians"
           git config user.email "adisetionugroho28@gmail.com"
           git add top-langs.svg
-          git diff --staged --quiet || git commit -m "chore: update top languages card"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: update top languages card"
+            git push origin HEAD:cards
+          fi
