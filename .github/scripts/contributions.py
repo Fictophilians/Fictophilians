@@ -159,8 +159,8 @@ def render(total, days, cur_len, cur_start, best_len, best_start, best_end):
             _text(82.5, 84, "Total Contributions", 14, 400, MUTED),
             _text(82.5, 114, total_range, 12, 400, MUTED),
             # current streak
-            _text(247.5, 108, "Current Streak", 14, 700, ACCENT),
-            _text(247.5, 145, cur_range, 12, 400, MUTED),
+            _text(247.5, 118, "Current Streak", 14, 700, ACCENT),
+            _text(247.5, 147, cur_range, 12, 400, MUTED),
             '<g mask="url(#mask_out_ring_behind_fire)">',
             f'<circle cx="247.5" cy="71" r="40" fill="none" stroke="{ACCENT}" stroke-width="5"/>',
             "</g>",
