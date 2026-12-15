@@ -12,12 +12,12 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <text class="t" x="25" y="35">Most Used Languages</text>
 <text class="n" x="25" y="73">Dart</text>
 <rect x="150" y="62" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="62" width="106.0" height="12" rx="6" fill="#3B82F6" style="animation-delay:0.0s"/>
-<text class="p" x="432" y="73">39.3%</text>
+<rect class="b" x="150" y="62" width="105.8" height="12" rx="6" fill="#3B82F6" style="animation-delay:0.0s"/>
+<text class="p" x="432" y="73">39.2%</text>
 <text class="n" x="25" y="103">TypeScript</text>
 <rect x="150" y="92" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="92" width="66.4" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.1s"/>
-<text class="p" x="432" y="103">24.6%</text>
+<rect class="b" x="150" y="92" width="66.7" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.1s"/>
+<text class="p" x="432" y="103">24.7%</text>
 <text class="n" x="25" y="133">HTML</text>
 <rect x="150" y="122" width="270" height="12" rx="6" fill="#21262D"/>
 <rect class="b" x="150" y="122" width="26.6" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.2s"/>
@@ -28,10 +28,10 @@ text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
 <text class="p" x="432" y="163">7.3%</text>
 <text class="n" x="25" y="193">C++</text>
 <rect x="150" y="182" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="182" width="17.8" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.4s"/>
+<rect class="b" x="150" y="182" width="17.7" height="12" rx="6" fill="#60A5FA" style="animation-delay:0.4s"/>
 <text class="p" x="432" y="193">6.6%</text>
 <text class="n" x="25" y="223">CSS</text>
 <rect x="150" y="212" width="270" height="12" rx="6" fill="#21262D"/>
-<rect class="b" x="150" y="212" width="16.6" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.5s"/>
+<rect class="b" x="150" y="212" width="16.5" height="12" rx="6" fill="#93C5FD" style="animation-delay:0.5s"/>
 <text class="p" x="432" y="223">6.1%</text>
 </svg>
