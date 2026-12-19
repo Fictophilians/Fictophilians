@@ -55,7 +55,7 @@ def _as_date(s: str) -> date:
     return datetime.strptime(s, "%Y-%m-%d").date()
 
 
-def streaks(days):
+def streaks(days, today=None):
     """Return (current_len, current_start, longest_len, longest_start, longest_end)."""
     ordered = sorted(days)
     if not ordered:
@@ -85,9 +85,16 @@ def streaks(days):
     longest = max(runs, key=lambda r: (r[0], r[2]))
 
     # The last run still counts as current when it ends today or yesterday,
-    # since the day in progress may simply have no commits yet.
+    # since the day in progress may simply have no commits yet. The reference
+    # is today, not the final calendar cell: the calendar always extends to
+    # Saturday of the current week with zero-count future cells, which would
+    # otherwise reset the current streak mid-week.
     last_run = runs[-1]
-    gap = (_as_date(ordered[-1]) - _as_date(last_run[2])).days
+    last_active = _as_date(last_run[2])
+    reference = today or datetime.now(timezone.utc).date()
+    if last_active > reference:
+        reference = last_active
+    gap = (reference - last_active).days
     if gap <= 1:
         return last_run[0], last_run[1], longest[0], longest[1], longest[2]
     return 0, None, longest[0], longest[1], longest[2]
@@ -130,9 +137,10 @@ def _text(cx, ty, value, size, weight, fill):
 def render(total, days, cur_len, cur_start, best_len, best_start, best_end):
     """Layout mirrors streak-stats.demolab.com so the card looks like the old one."""
     ordered = sorted(days)
-    last = ordered[-1] if ordered else None
+    active = [d for d in ordered if days[d] > 0]
+    last_active = active[-1] if active else None
     total_range = f"{fmt_range(ordered[0])} - Present" if ordered else ""
-    cur_range = fmt_range(cur_start, last) if cur_len else ""
+    cur_range = fmt_range(cur_start, last_active) if cur_len else ""
     best_range = fmt_range(best_start, best_end) if best_len else ""
     shown_total = f"{total:,}" if total is not None else "-"
 
