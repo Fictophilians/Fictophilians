@@ -10,6 +10,7 @@ Env vars:
 import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 from datetime import date, datetime, timedelta, timezone
 from xml.sax.saxutils import escape
@@ -186,6 +187,27 @@ def render(total, days, cur_len, cur_start, best_len, best_start, best_end):
             "</svg>",
         ]
     ) + "\n"
+
+
+def bump_card_cache(readme_text: str, card_name: str, stamp: str) -> str:
+    """Set the ?v= cache-bust query on a card image URL in the README.
+
+    GitHub proxies README images through Camo, which caches by URL, so a
+    fresh query forces the newly generated card to be fetched. Only the
+    matching card URL is rewritten; other attributes stay untouched.
+    """
+
+    def _replace(match):
+        url = match.group(0)
+        parts = urllib.parse.urlsplit(url)
+        query = urllib.parse.parse_qsl(parts.query, keep_blank_values=True)
+        query = [(k, v) for k, v in query if k != "v"] + [("v", stamp)]
+        return urllib.parse.urlunsplit(
+            (parts.scheme, parts.netloc, parts.path, urllib.parse.urlencode(query), parts.fragment)
+        )
+
+    pattern = re.compile(r"https?://[^\s\"')]*" + re.escape(card_name) + r"(?:\?[^\s\"')]*|)")
+    return pattern.sub(_replace, readme_text)
 
 
 def main():

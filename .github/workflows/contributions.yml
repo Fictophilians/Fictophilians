@@ -53,3 +53,38 @@ jobs:
             git commit -m "chore: update contributions card"
             git push origin HEAD:cards
           fi
+
+      # Camo caches README images by URL, so refresh the ?v= stamp daily.
+      - name: Bump README cache stamp
+        env:
+          STAMP: ${{ github.run_id }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import sys
+          from datetime import date
+
+          sys.path.insert(0, "main/.github/scripts")
+          import contributions
+
+          stamp = os.environ.get("STAMP") or date.today().strftime("%Y%m%d")
+          path = "main/README.md"
+          with open(path, encoding="utf-8") as f:
+              text = f.read()
+          for card in ("contributions.svg", "top-langs.svg"):
+              text = contributions.bump_card_cache(text, card, stamp)
+          with open(path, "w", encoding="utf-8") as f:
+              f.write(text)
+          print(f"Bumped cache stamps to {stamp}")
+          PY
+
+      - name: Commit README stamp if changed
+        working-directory: main
+        run: |
+          git config user.name "Fictophilians"
+          git config user.email "adisetionugroho28@gmail.com"
+          git add README.md
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: refresh profile card cache stamp"
+            git push origin HEAD:main
+          fi
