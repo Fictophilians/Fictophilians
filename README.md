@@ -99,11 +99,11 @@ I'm a Vocational student who love building web and mobile applications end to en
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fictophilians/Fictophilians/cards/top-langs.svg?v=51308025269" alt="Most used languages" />
+  <img src="https://raw.githubusercontent.com/Fictophilians/Fictophilians/cards/top-langs.svg?v=51566914668" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Fictophilians/Fictophilians/cards/contributions.svg?v=51308025269" alt="GitHub contributions, current streak, longest streak" />
+  <img src="https://raw.githubusercontent.com/Fictophilians/Fictophilians/cards/contributions.svg?v=51566914668" alt="GitHub contributions, current streak, longest streak" />
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3B82F6,100:0D1117&height=2&section=header" width="100%" />
